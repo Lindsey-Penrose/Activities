@@ -1,0 +1,1 @@
+# function that accepts two numbers as parameters (num1, num2) and returns an array of results from performing all known mathematical operations on them    
